@@ -42,11 +42,11 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 ## 📅 Bu hafta (30 Kasım - 6 Aralık)
 
 - [x] Pazartesi: Geçen haftanın kapanışı ve yeni plan
-- [ ] Salı: Açık kaynak taraması: katkı yapılacak projeleri seç
-- [ ] Çarşamba: İlk açık kaynak katkısı (pull request)
-- [ ] Perşembe: Prompt kütüphanesine yeni prompt (08 · Açık kaynağa ilk katkı)
+- [ ] Salı: C# oyun mekanikleri deposu: ilk mekanik (Zar Savaşı)
+- [ ] Çarşamba: Yeni mini uygulama: Menü Fiyat Hesaplayıcı
+- [ ] Perşembe: Prompt kütüphanesine yeni prompt (08 · Yapay zekâ ile yeni dil öğrenmek)
 - [ ] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
-- [ ] Cumartesi: İkinci açık kaynak katkısı ya da geri bildirimlere yanıt
+- [ ] Cumartesi: C# deposuna ikinci mekanik
 - [ ] Pazar: Haftalık kapanış
 
 *(Her pazartesi güncellenir)*
