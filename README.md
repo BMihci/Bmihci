@@ -39,15 +39,15 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - Oyun geliştirme (C# öğreniyorum)
 - Haftalık küçük projeler ve günlük commit rutini
 
-## 📅 Bu hafta (23-29 Kasım)
+## 📅 Bu hafta (30 Kasım - 6 Aralık)
 
-- [x] Pazartesi: Profil güncellemesi ve geçen haftanın kapanışı
-- [x] Salı: Prompt kütüphanesine yeni prompt (06 · Tek dosya web uygulaması)
-- [x] Çarşamba: Kingfool: şifreler özetlenerek saklanıyor
-- [x] Perşembe: Kafe Stok ve Kasa Defteri v1.1: gün sonu raporunu paylaşma
-- [x] Cuma: Prompt kütüphanesine yeni prompt (07)
-- [x] Cumartesi: Kingfool tarayıcı demosu
-- [ ] Pazar: Haftalık kapanış ve yeni hafta planı
+- [x] Pazartesi: Geçen haftanın kapanışı ve yeni plan
+- [ ] Salı: Açık kaynak taraması: katkı yapılacak projeleri seç
+- [ ] Çarşamba: İlk açık kaynak katkısı (pull request)
+- [ ] Perşembe: Prompt kütüphanesine yeni prompt (08 · Açık kaynağa ilk katkı)
+- [ ] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
+- [ ] Cumartesi: İkinci açık kaynak katkısı ya da geri bildirimlere yanıt
+- [ ] Pazar: Haftalık kapanış
 
 *(Her pazartesi güncellenir)*
 
