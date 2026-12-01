@@ -12,6 +12,7 @@ Fikirleri çalışan prototiplere çeviriyorum: sevimli mobil oyunlar, kafeler g
 |---|---|---|---|
 | **Mesafeler Uçar Gider** | Uzak mesafe temalı, sevimli (cozy) mobil merge oyunu. 80 seviye, el boyaması görünüm, Türkçe ve İngilizce. | [▶ Oyna](https://bmihci.github.io/mesafeler-ucar-gider/) | [mesafeler-ucar-gider](https://github.com/BMihci/mesafeler-ucar-gider) |
 | **Recipes of Barista – 3D Deluxe** | Three.js ile 3D slot makinesi ve çizgi roman tarzı hikâye. 9 dil, 100 bölümlük zaman yolculuğu. | [▶ Oyna](https://recipes-of-barista.netlify.app/) | [recipes-of-barista](https://github.com/BMihci/recipes-of-barista) |
+| **C# Oyun Mekanikleri** | C# öğrenirken her hafta yazdığım küçük konsol oyunları. İlki: Zar Savaşı. | | [csharp-oyun-mekanikleri](https://github.com/BMihci/csharp-oyun-mekanikleri) |
 
 ## ☕ Küçük işletmeler için yazılım
 
@@ -42,7 +43,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 ## 📅 Bu hafta (30 Kasım - 6 Aralık)
 
 - [x] Pazartesi: Geçen haftanın kapanışı ve yeni plan
-- [ ] Salı: C# oyun mekanikleri deposu: ilk mekanik (Zar Savaşı)
+- [x] Salı: C# oyun mekanikleri deposu: ilk mekanik (Zar Savaşı)
 - [ ] Çarşamba: Yeni mini uygulama: Menü Fiyat Hesaplayıcı
 - [ ] Perşembe: Prompt kütüphanesine yeni prompt (08 · Yapay zekâ ile yeni dil öğrenmek)
 - [ ] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
