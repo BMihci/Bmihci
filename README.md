@@ -20,6 +20,7 @@ Fikirleri çalışan prototiplere çeviriyorum: sevimli mobil oyunlar, kafeler g
 |---|---|---|---|
 | **Kingfool Inc. — Kafe Satış Tahmini** | Makine öğrenmesiyle günlük ürün satışını tahmin eder; hammadde ihtiyacı, menü kârlılığı ve günlük işletme bülteni üretir. Masaüstü, REST API ve Android. | [▶ Dene](https://bmihci.github.io/CafePredictionApp/demo/) | [CafePredictionApp](https://github.com/BMihci/CafePredictionApp) |
 | **Kafe Stok ve Kasa Defteri** | Telefonda çalışan satış, gider, gün sonu kasa sayımı ve stok takibi. Azalan stoğu uyarır, Excel'e aktarır, internetsiz çalışır. | [▶ Aç](https://bmihci.github.io/kafe-stok-kasa-defteri/) | [kafe-stok-kasa-defteri](https://github.com/BMihci/kafe-stok-kasa-defteri) |
+| **Menü Fiyat Hesaplayıcı** | Reçete maliyetinden ve hedef maliyet oranından önerilen satış fiyatını hesaplar; KDV ve yuvarlama dahil. | [▶ Aç](https://bmihci.github.io/menu-fiyat-hesaplayici/) | [menu-fiyat-hesaplayici](https://github.com/BMihci/menu-fiyat-hesaplayici) |
 
 ## 🧰 Küçük araçlar
 
@@ -44,7 +45,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 
 - [x] Pazartesi: Geçen haftanın kapanışı ve yeni plan
 - [x] Salı: C# oyun mekanikleri deposu: ilk mekanik (Zar Savaşı)
-- [ ] Çarşamba: Yeni mini uygulama: Menü Fiyat Hesaplayıcı
+- [x] Çarşamba: Yeni mini uygulama: Menü Fiyat Hesaplayıcı
 - [ ] Perşembe: Prompt kütüphanesine yeni prompt (08 · Yapay zekâ ile yeni dil öğrenmek)
 - [ ] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
 - [ ] Cumartesi: C# deposuna ikinci mekanik
