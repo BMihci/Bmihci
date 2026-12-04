@@ -47,7 +47,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - [x] Salı: C# oyun mekanikleri deposu: ilk mekanik (Zar Savaşı)
 - [x] Çarşamba: Yeni mini uygulama: Menü Fiyat Hesaplayıcı
 - [x] Perşembe: Prompt kütüphanesine yeni prompt (08 · Yapay zekâ ile yeni dil öğrenmek)
-- [ ] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
+- [x] Cuma: Kafe Stok ve Kasa Defteri: ürün kategorileri
 - [ ] Cumartesi: C# deposuna ikinci mekanik
 - [ ] Pazar: Haftalık kapanış
 
