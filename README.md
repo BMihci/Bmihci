@@ -47,7 +47,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - [x] Salı: C# 03 · Yılan (gerçek zamanlı oyun döngüsü)
 - [x] Çarşamba: Menü Fiyat Hesaplayıcı v1.1: yazdırılabilir menü kartı
 - [x] Perşembe: Prompt kütüphanesine yeni prompt (09 · Araç fikrini sınamak)
-- [ ] Cuma: Kafe Stok ve Kasa Defteri: aylık özet raporu
+- [x] Cuma: Kafe Stok ve Kasa Defteri: aylık özet raporu
 - [ ] Cumartesi: C# 04 · Kelime Avı
 - [ ] Pazar: Haftalık kapanış
 
