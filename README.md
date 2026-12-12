@@ -12,7 +12,7 @@ Fikirleri çalışan prototiplere çeviriyorum: sevimli mobil oyunlar, kafeler g
 |---|---|---|---|
 | **Mesafeler Uçar Gider** | Uzak mesafe temalı, sevimli (cozy) mobil merge oyunu. 80 seviye, el boyaması görünüm, Türkçe ve İngilizce. | [▶ Oyna](https://bmihci.github.io/mesafeler-ucar-gider/) | [mesafeler-ucar-gider](https://github.com/BMihci/mesafeler-ucar-gider) |
 | **Recipes of Barista – 3D Deluxe** | Three.js ile 3D slot makinesi ve çizgi roman tarzı hikâye. 9 dil, 100 bölümlük zaman yolculuğu. | [▶ Oyna](https://recipes-of-barista.netlify.app/) | [recipes-of-barista](https://github.com/BMihci/recipes-of-barista) |
-| **C# Oyun Mekanikleri** | C# öğrenirken her hafta yazdığım küçük konsol oyunları: Zar Savaşı, Hazine Avı, Yılan. | | [csharp-oyun-mekanikleri](https://github.com/BMihci/csharp-oyun-mekanikleri) |
+| **C# Oyun Mekanikleri** | C# öğrenirken her hafta yazdığım küçük konsol oyunları: Zar Savaşı, Hazine Avı, Yılan, Kelime Avı. | | [csharp-oyun-mekanikleri](https://github.com/BMihci/csharp-oyun-mekanikleri) |
 
 ## ☕ Küçük işletmeler için yazılım
 
@@ -48,7 +48,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - [x] Çarşamba: Menü Fiyat Hesaplayıcı v1.1: yazdırılabilir menü kartı
 - [x] Perşembe: Prompt kütüphanesine yeni prompt (09 · Araç fikrini sınamak)
 - [x] Cuma: Kafe Stok ve Kasa Defteri: aylık özet raporu
-- [ ] Cumartesi: C# 04 · Kelime Avı
+- [x] Cumartesi: C# 04 · Kelime Avı
 - [ ] Pazar: Haftalık kapanış
 
 *(Her pazartesi güncellenir)*
