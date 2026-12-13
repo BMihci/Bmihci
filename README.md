@@ -49,7 +49,7 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - [x] Perşembe: Prompt kütüphanesine yeni prompt (09 · Araç fikrini sınamak)
 - [x] Cuma: Kafe Stok ve Kasa Defteri: aylık özet raporu
 - [x] Cumartesi: C# 04 · Kelime Avı
-- [ ] Pazar: Haftalık kapanış
+- [x] Pazar: Haftalık kapanış
 
 *(Her pazartesi güncellenir)*
 
