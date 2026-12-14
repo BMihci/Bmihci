@@ -41,15 +41,15 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 - Oyun geliştirme (C# öğreniyorum)
 - Haftalık küçük projeler ve günlük commit rutini
 
-## 📅 Bu hafta (7-13 Aralık)
+## 📅 Bu hafta (14-20 Aralık)
 
-- [x] Pazartesi: Hazine Avı doğrulandı, profil güncellemesi
-- [x] Salı: C# 03 · Yılan (gerçek zamanlı oyun döngüsü)
-- [x] Çarşamba: Menü Fiyat Hesaplayıcı v1.1: yazdırılabilir menü kartı
-- [x] Perşembe: Prompt kütüphanesine yeni prompt (09 · Araç fikrini sınamak)
-- [x] Cuma: Kafe Stok ve Kasa Defteri: aylık özet raporu
-- [x] Cumartesi: C# 04 · Kelime Avı
-- [x] Pazar: Haftalık kapanış
+- [x] Pazartesi: Profil güncellemesi
+- [ ] Salı: Menü Fiyat Hesaplayıcı: ürünleri Kafe Defteri'ne aktarma
+- [ ] Çarşamba: C# 05 · XOX (yenilmeyen yapay zekâ)
+- [ ] Perşembe: Prompt kütüphanesine yeni prompt (10 · Yapay zekânın yazdığı kodu anlamak)
+- [ ] Cuma: Kafe Stok ve Kasa Defteri: Menü Fiyat'tan ürün içe aktarma
+- [ ] Cumartesi: C# deposuna "Kendin dene" alıştırmaları
+- [ ] Pazar: Haftalık kapanış
 
 *(Her pazartesi güncellenir)*
 
