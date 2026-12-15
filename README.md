@@ -36,22 +36,15 @@ Yapay zekâ ile oyun, uygulama ve küçük işletme yazılımı geliştirirken g
 
 ---
 
-## 🌱 Şu an
+## 🌱 Hakkımda
 
-- Oyun geliştirme (C# öğreniyorum)
-- Haftalık küçük projeler ve günlük commit rutini
+- **Limited Education Studios** adıyla Android için ücretsiz oyun ve uygulamalar geliştiriyorum.
+- Küçük işletmelerin günlük işini kolaylaştıran, kurulum gerektirmeyen araçlar yapıyorum.
+- C# öğreniyorum; öğrendiklerimi küçük konsol oyunlarına dönüştürüyorum.
 
-## 📅 Bu hafta (14-20 Aralık)
+## 🛠️ Kullandıklarım
 
-- [x] Pazartesi: Profil güncellemesi
-- [ ] Salı: Menü Fiyat Hesaplayıcı: ürünleri Kafe Defteri'ne aktarma
-- [ ] Çarşamba: C# 05 · XOX (yenilmeyen yapay zekâ)
-- [ ] Perşembe: Prompt kütüphanesine yeni prompt (10 · Yapay zekânın yazdığı kodu anlamak)
-- [ ] Cuma: Kafe Stok ve Kasa Defteri: Menü Fiyat'tan ürün içe aktarma
-- [ ] Cumartesi: C# deposuna "Kendin dene" alıştırmaları
-- [ ] Pazar: Haftalık kapanış
-
-*(Her pazartesi güncellenir)*
+HTML · CSS · JavaScript (PWA) · Python (scikit-learn, FastAPI, Tkinter) · Kotlin (Jetpack Compose) · C# / .NET · Three.js · Capacitor · Firebase · Supabase · Playwright
 
 ---
 
